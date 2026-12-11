@@ -24,7 +24,7 @@
 	and `Info.plist Preprocessor Prefix File` to `main/main_Praat.h`.
 */
 #define PRAAT_NAME  Praat
-#define PRAAT_VERSION_STR  7.0.04beta
+#define PRAAT_VERSION_STR  7.0.04beta1
 #define PRAAT_VERSION_NUM  7004
 #define PRAAT_YEAR  2026
 #define PRAAT_MONTH  12
