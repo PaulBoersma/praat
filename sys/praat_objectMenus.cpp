@@ -688,6 +688,7 @@ OK
 	Melder_getCurrentFolder (& currentFolder);
 	SET_STRING (folder, MelderFolder_peekPath (& currentFolder))
 DO
+	Melder_checkTrust (interpreter, U"save all manual pages as HTML files to the folder\n", folder);
 	ManPages_writeAllToHtmlDir (theCurrentPraatApplication -> manPages, nullptr, folder);
 	END_NO_NEW_DATA
 }
